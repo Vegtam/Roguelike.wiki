@@ -8,6 +8,8 @@ Maps
 
 
 ---rough example: '@' is player character, othery symbols are nearby features
+
+--will find screenshot for ascii art... it doesn't look right...
 .....,.,..,.,.,.,,,.,.,.,.,.,.,.,.,.,.,..,
 .,.,.,.,,,..,...,.,...,..,,,.,.,,.,..,.,.,
 ,.,.,.,.,.				,.,.,.,.,.,.,.,.,.
