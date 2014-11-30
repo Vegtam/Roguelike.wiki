@@ -1,2 +1,4 @@
 Welcome to the Roguelike wiki!
- Plans
+ 
+
+[Player Features](https://github.com/Vegtam/Roguelike/wiki/Player)
