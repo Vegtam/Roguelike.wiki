@@ -1,0 +1,6 @@
+When a player is in a group of 7 or more humans the group will elect a leader.  Morale, social skills, Beauty, Charisma, completed quests/missions, and relationships with group members will effect the outcome.  Group resources will be pooled and you will have access to items based on your ranking in the group. Higher value items will be distributed to higher ranking members. Failure to comply will result in removal from the group and the possibility of the group becoming hostile.
+
+If the player is not elected, occasionally he will be assigned tasks.  Completion of these tasks will effect morale, and group standing.  Failure to complete these tasks will lower morale, and consecutive failures over time will result in removal from the group.  Toleration of failures depends on group ranking.
+
+If the player is elected, he will have access to the group menu.  You will have access to group member's inventories and assign items through it.  A task menu will also be available, through that you will be able to issue tasks such as gather supplies (consumable liquids, food, ammo, medicine, or any combination) from a small area, secure a building, hide, attack, retreat, and construct a small building.
+
