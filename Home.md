@@ -8,3 +8,5 @@ Welcome to the Roguelike wiki!
 [20141129 - Player Politics](https://github.com/Vegtam/Roguelike/wiki/Player-Politics)
 
 [20141129 - Environment interaction](https://github.com/Vegtam/Roguelike/wiki/Environment-interaction)
+
+[20141129 - Environmental Hazards](https://github.com/Vegtam/Roguelike/wiki/Environmental-Hazards)
