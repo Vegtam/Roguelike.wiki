@@ -1,4 +1,4 @@
-import os
+(({import os
 from random import randrange
 
 
@@ -67,4 +67,4 @@ class MapGenerator(object):
                     line += str(terrainGenerator.generateTerrain([0,0,0,0,0,0,0,0]))
                 print(line)
 
-generatorOn = MapGenerator(0,0,32,32)
+generatorOn = MapGenerator(0,0,32,32)}))
