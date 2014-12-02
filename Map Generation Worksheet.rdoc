@@ -1,4 +1,5 @@
-(({import os
+(({
+import os
 from random import randrange
 
 
@@ -13,10 +14,28 @@ class Tile(object):
         self.displayIndex = tileID #for use by display
 
 class Terrain(GameObject):
-    def __init__(self, terrainID):
+    def __init__(self):
         #creature movement multiplier; no movement = 0, dirt = 5, flat stone = 10
         self.moveRate = self.getMoveRate(terrainID)
-        self.display = Tile(terrainID)
+        terrainID = 0
+
+    def getTerrain(terrainID):
+        if terrainID == 0:
+            return('Void')
+        elif terrainID == 1:
+            return('Ocean')
+        elif terrainID == 2:
+            return('Sand')
+        elif terrainID == 3:
+            return('Grass')
+        elif terrainID == 4:
+            return('Dirt')
+        elif terrainID == 5:
+            return('Swamp')
+        elif terrainID == 6:
+            return('Flat Stone')
+        else:
+            return('No Terrain ID')
 
     def getMoveRate(self, terrainID):
         #needs work but wanted a hookpoint
@@ -35,6 +54,10 @@ class Terrain(GameObject):
         elif terrainID == 6: #flat stone
             return(10)
 
+class BiomeMap(object):
+    def __init__(self, xSize, ySize):
+        generateMap = MapGenerator(xSize, ySize)
+
 class TerrainGenerator(object):
     def __init__(self, surroundingTerrain = [0,0,0,0,0,0,0,0]):
         self.generateTerrain(surroundingTerrain)
@@ -47,24 +70,24 @@ class TerrainGenerator(object):
             terrain = randrange(6)
             compatibleTypes = [] #for future use to prevent extremes in terrain proximity
             compatibleTypes.append(getCompatibleTypes(randrange(6)))
-            return(terrain) #will return a random compatible type of terrain                        
-                
-            
-                
+            return(terrain) #will return a random compatible type of terrain         
         
 
 class MapGenerator(object):
-    def __init__(self, xPosition, yPosition, xSize, ySize):
-        testMap = os.path.join("/home","luke","testMap.txt")
-        x = 0
-        y = 0
-        terrainGenerator = TerrainGenerator()
-        #/home/luke/NetBeansProjects
-        with(open(testMap, mode = 'w')) as curMap:
-            for i in range(ySize):
-                line = ''
-                for j in range(xSize):
-                    line += str(terrainGenerator.generateTerrain([0,0,0,0,0,0,0,0]))
-                print(line)
+    def __init__(self):
+        on = True
 
-generatorOn = MapGenerator(0,0,32,32)}))
+    def generateBaseMap(self, xSize, ySize):
+        baseMap = [[0]*5 for i in range(5)]
+        return(baseMap)
+
+    def generateRandomMap(self, basemap):
+        for y in range(len(basemap)):
+            for x in range(len(basemap[y])):
+                basemap[x][y] = randrange(20)
+        return(basemap)
+
+generatorOn = MapGenerator()
+randomMap = generatorOn.generateRandomMap(generatorOn.generateBaseMap(32,32))
+print(randomMap)
+}))
