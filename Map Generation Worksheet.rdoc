@@ -55,8 +55,17 @@ class Terrain(GameObject):
             return(10)
 
 class BiomeMap(object):
-    def __init__(self, xSize, ySize):
-        generateMap = MapGenerator(xSize, ySize)
+    def __init__(self, biome = None):
+        self.generator = MapGenerator()
+
+    def getRandomMap(self, xSize, ySize):
+        baseMap = self.generator.generateBaseMap(xSize, ySize)
+        randomMap = self.generator.randomizeTerrain(baseMap)
+        return(randomMap)
+
+    def getTerrainID(self, mapObject, xPos, yPos):
+        return(mapObject[xPos][yPos])
+
 
 class TerrainGenerator(object):
     def __init__(self, surroundingTerrain = [0,0,0,0,0,0,0,0]):
@@ -81,13 +90,15 @@ class MapGenerator(object):
         baseMap = [[0]*5 for i in range(5)]
         return(baseMap)
 
-    def generateRandomMap(self, basemap):
-        for y in range(len(basemap)):
-            for x in range(len(basemap[y])):
-                basemap[x][y] = randrange(20)
-        return(basemap)
+    def randomizeTerrain(self, baseMap):
+        for y in range(len(baseMap)):
+            for x in range(len(baseMap[y])):
+                baseMap[x][y] = randrange(20)
+        return(baseMap)
 
-generatorOn = MapGenerator()
-randomMap = generatorOn.generateRandomMap(generatorOn.generateBaseMap(32,32))
-print(randomMap)
+biomeGenerator = BiomeMap()
+randomBiomeMap = biomeGenerator.getRandomMap(32, 32)
+print(randomBiomeMap)
+                
+
 }))
