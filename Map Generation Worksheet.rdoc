@@ -1,4 +1,5 @@
 (({
+
 import os
 from random import randrange
 
@@ -55,36 +56,33 @@ class Terrain(GameObject):
             return(10)
 
 class BiomeMap(object):
-    def __init__(self, biome = None):
+    def __init__(self, xSize, ySize, biome = None):
         self.generator = MapGenerator()
+        if biome == 'Random':        
+            self.map = self.getRandomMap(xSize, ySize)
+            print(self.map)
 
     def getRandomMap(self, xSize, ySize):
         baseMap = self.generator.generateBaseMap(xSize, ySize)
         randomMap = self.generator.randomizeTerrain(baseMap)
         return(randomMap)
 
-    def getTerrainID(self, mapObject, xPos, yPos):
-        return(mapObject[xPos][yPos])
+    def getTerrainID(self, xPos, yPos):
+        return(self.map[xPos][yPos])
 
 
 class TerrainGenerator(object):
-    def __init__(self, surroundingTerrain = [0,0,0,0,0,0,0,0]):
-        self.generateTerrain(surroundingTerrain)
+    def __init__(self):
+        on = True
+        #self.generateTerrain(surroundingTerrain)
 
-    def generateTerrain(self, surroundingTerrain):
-        if sum(surroundingTerrain) == 0:
-            terrain = randrange(6)
-            return(terrain)
-        else:
-            terrain = randrange(6)
-            compatibleTypes = [] #for future use to prevent extremes in terrain proximity
-            compatibleTypes.append(getCompatibleTypes(randrange(6)))
-            return(terrain) #will return a random compatible type of terrain         
-        
+    def generateRandomTerrain(self):
+        terrain = randrange(6)
+        return(terrain)        
 
 class MapGenerator(object):
     def __init__(self):
-        on = True
+        self.generator = TerrainGenerator()
 
     def generateBaseMap(self, xSize, ySize):
         baseMap = [[0]*5 for i in range(5)]
@@ -93,12 +91,13 @@ class MapGenerator(object):
     def randomizeTerrain(self, baseMap):
         for y in range(len(baseMap)):
             for x in range(len(baseMap[y])):
-                baseMap[x][y] = randrange(20)
+                baseMap[x][y] = self.generator.generateRandomTerrain()
         return(baseMap)
 
-biomeGenerator = BiomeMap()
-randomBiomeMap = biomeGenerator.getRandomMap(32, 32)
-print(randomBiomeMap)
+biomeMap = BiomeMap(32,32, biome = 'Random')
+
+print(biomeMap)
                 
+
 
 }))
