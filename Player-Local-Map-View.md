@@ -1,0 +1,1 @@
+![](https://github.com/Vegtam/Roguelike/blob/master/viewDisplayDrafts/localCharacterView.png)
