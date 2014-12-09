@@ -9,6 +9,8 @@ Player Maintenance Stats
 - Heat (0-100)- your internal temperature, if it reaches 20 you will get frostbite, 10 will cause Hypothermia, 0 will freeze you to death.  Above 70 will cause increased thirst, above 80 will cause heat exhaustion lowering stamina and heat cramps increasing encumbrance and lowering physical stats, above 90 your character may get heat stroke, at 100 your character is cooked.  Clothing, climate, physical actions all affect this stat.
 - Odor (-100 - 100) - how you smell to others.  NPCs give best reaction at 0.  Above that hunting animals and zombies can track you better and NPCs reactions will lower.  Below that makes you smell like death, zombies and hunting animals will leave you alone, but NPC reactions will be significantly lowered.  At -80 or below, NPCs may mistake you for a zombie and become hostile.  The better your personal Hygiene the closer to 0 you will stay.  Heat and physical actions will increase your odor, wearing clothes from dead zombies, walking over corpses, applying zombie parts, and infections will decrease this below 0. 
 
+- Speed - determined by Dexterity for physical actions or Intelligence for mental actions, level of skill being used, hunger, terrain, heat and encumbrance.  Determines turn speed.
+
 
 Resistances
 - Pain, disease, injury, poison, food, drug are all stat based
@@ -23,7 +25,7 @@ Resistances
 ---Dexterity 
 	*Skills that cause increase = Jumping, Sneaking, Pickpocketing, Dodging, Hand to Hand, Firearms, Throwing, 1H Bladed, 1H Piercing, 2H Piercing, Shields
 		Crafting is mostly goverened by this skill and Intelligence.  Crafting will have a very small chance of increasing this skill if item is not trivial.
-	* Affects Injury Resistance, Running speed, distance at which you are noticed by other creatures that don't rely on smell, sneak chances, stealing chances
+	* Affects player speed, Injury Resistance, Running speed, distance at which you are noticed by other creatures that don't rely on smell, sneak chances, stealing chances
 
 ---Constitution
 	* Skills that cause increase = Running, Swimming, Climbing, 1H Blunt, 2H Bladed, 2H Blunt
