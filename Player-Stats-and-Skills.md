@@ -53,6 +53,7 @@ Resistances
 
 
 Skills and Stat Reliance
+- Skills increased through usage and not stat increase will increase stats.  Every 20 points in skills with shared stat reliance will increase that stat by 1, Skills have no maximum, but the higher the skill, the more usage it requires to increase it
 
 ---Physical
 - Running (str, con)
