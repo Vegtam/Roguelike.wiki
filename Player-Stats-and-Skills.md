@@ -1,8 +1,16 @@
 All stats will start at 5.  The player will have a small pool of points that can be allocated to increasing stats or skills.  Increased stats past 6 will increase related skills by +1 per stat increase and increase the chance of improving skills through usage.  Skills will decrease by -4 for every decrease below 3 and dramatically decrease the chance of increasing related skills through usage.  There will be no max, but as character goes up in stats, the character has to do more to continue increasing.  The same applies for skills depending on intelligence level.
 
 # Player Maintenance Stats
-- Pain (0-100) - an overall representation of how much pain your character is in, will affect mood above 25, all physical stats above 50, and perception above 75, learning new skills will be difficult, at 100 if your character is not dead through injury, then it will die from shock.
-- Mood (0-100) - how your character feels about life, if your mood is above 80, you get positive modifiers to all skill gain, hunger and thirst will deteriorate slower, and NPC reactions will be better.  Moods below 40 will result in the opposite. If your mood reaches 25 you will no longer be able to take actions that do not increase mood.  If you reach 0, your character will commit suicide.  Is contagious.
+- Pain (0-100) - an overall representation of how much pain your character is in will affect
+  - mood above 25
+  - all physical stats above 50
+  - perception above 75, learning new skills will be difficult
+  - at 100 if your character is not dead through injury, then it will die from shock.
+- Mood (0-100) - how your character feels about life. Is contagious. if your mood is 
+  - above 80, you get positive modifiers to all skill gain, hunger and thirst will deteriorate slower, and NPC reactions will be better
+  - below 40 will result in the opposite
+  - mood 25 or below you will no longer be able to take actions that do not increase mood
+  - 0, your character will commit suicide.  
 - Hunger (0-100) - how hungry your character is, low levels below 20 will increase your mood, help with skill gains, and reduce pain, if your character tries to eat something that will take his hunger below 0, he will vomit and hunger will be increased significantly.  If you character reaches 60 hunger skill gain will slow down, 80 affects all physical stats and stamina, 100 means your character has starved to death.  This increases over time, and physical actions increase it further.
 - Thirst (0-100) - how thirsty your character is, low levels don't do much.  High levels do, if thirst is above 60 constitution will be reduced as well as skills that rely on constitution. If thirst is above 80, Charisma, beauty and social skills will be affected due to inability to speak. At 100 your character will die of dehydration.  This increases over time, hot and dry climates and physical actions increase it faster.
 - Overall Encumbrance (0 - STR modifier) - how much your character can carry, highly dependent on strength.  High levels will cause your character to move slower, decrease dexterity and cause thirst, hunger, and mood, to worsen faster
