@@ -17,9 +17,21 @@ All stats will start at 5.  The player will have a small pool of points that can
   - 60 and above,  hunger skill gain will slow down
   - 80 and above,  affects all physical stats and stamina
   - 100 means your character has starved to death 
-- Thirst (0-100) - how thirsty your character is, low levels don't do much.  High levels do, if thirst is above 60 constitution will be reduced as well as skills that rely on constitution. If thirst is above 80, Charisma, beauty and social skills will be affected due to inability to speak. At 100 your character will die of dehydration.  This increases over time, hot and dry climates and physical actions increase it faster.
-- Overall Encumbrance (0 - STR modifier) - how much your character can carry, highly dependent on strength.  High levels will cause your character to move slower, decrease dexterity and cause thirst, hunger, and mood, to worsen faster
-- Heat (0-100)- your internal temperature, if it reaches 20 you will get frostbite, 10 will cause Hypothermia, 0 will freeze you to death.  Above 70 will cause increased thirst, above 80 will cause heat exhaustion lowering stamina and heat cramps increasing encumbrance and lowering physical stats, above 90 your character may get heat stroke, at 100 your character is cooked.  Clothing, climate, physical actions all affect this stat.
+- Thirst (0-100) - how thirsty your character is. This increases over time, hot and dry climates and physical actions increase it faster.
+  - low levels don't do much
+  - above 60, constitution will be reduced as well as skills that rely on constitution
+  - above 80, Charisma, beauty and social skills will be affected due to inability to speak
+  - 100 your character will die of dehydration.  
+- Overall Encumbrance (0 - STR modifier) - how much your character can carry, highly dependent on strength
+  - High levels will cause your character to move slower, decrease dexterity and cause thirst, hunger, and mood, to worsen faster
+- Heat (0-100)- your internal temperature. Clothing, climate, physical actions all affect this stat.
+  - at 100 your character is cooked
+  - above 90 your character may get heat stroke
+  - above 80 will cause heat exhaustion lowering stamina and heat cramps increasing encumbrance and lowering physical stats
+  - Above 70 will cause increased thirst
+  - 20 you will get frostbite
+  - 10 will cause Hypothermia
+  - 0 will freeze you to death.  
 - Odor (-100 - 100) - how you smell to others.  NPCs give best reaction at 0.  Above that hunting animals and zombies can track you better and NPCs reactions will lower.  Below that makes you smell like death, zombies and hunting animals will leave you alone, but NPC reactions will be significantly lowered.  At -80 or below, NPCs may mistake you for a zombie and become hostile.  The better your personal Hygiene the closer to 0 you will stay.  Heat and physical actions will increase your odor, wearing clothes from dead zombies, walking over corpses, applying zombie parts, and infections will decrease this below 0. 
 
 - Speed - determined by Dexterity for physical actions or Intelligence for mental actions, level of skill being used, hunger, terrain, heat and encumbrance.  Determines turn speed.
