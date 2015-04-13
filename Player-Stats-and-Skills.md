@@ -1,45 +1,63 @@
 All stats will start at 5.  The player will have a small pool of points that can be allocated to increasing stats or skills.  Increased stats past 6 will increase related skills by +1 per stat increase and increase the chance of improving skills through usage.  Skills will decrease by -4 for every decrease below 3 and dramatically decrease the chance of increasing related skills through usage.  There will be no max, but as character goes up in stats, the character has to do more to continue increasing.  The same applies for skills depending on intelligence level.
 
 # Player Maintenance Stats
-- Pain (0-100) - an overall representation of how much pain your character is in will affect
-  - above 25, mood 
-  - above 50, all physical stats 
-  - above 75, perception, learning new skills will be difficult
-  - at 100, if your character is not dead through injury, then it will die from shock.
-- Mood (0-100) - how your character feels about life. Is contagious. if your mood is 
-  - above 80, positive modifiers to all skill gain, hunger and thirst will deteriorate slower, and NPC reactions will be better
-  - below 40, negative modifiers to all skill gain, hunger and thirst deteriorate faster, and NPC reactions are worse
-  - mood 25 or below, you will no longer be able to take actions that do not increase mood
-  - 0, your character will commit suicide.  
+- Pain (0-100) - an overall representation of how much pain your character is in
+  - Initial Value: 0
+  - Effects
+    - above 25, mood 
+    - above 50, all physical stats 
+    - above 75, perception, learning new skills will be difficult
+    - at 100, if your character is not dead through injury, then it will die from shock.
+- Mood (0-100) - how your character feels about life. Is contagious.
+  - Initial Value: 50
+  - Effects
+    - above 80, positive modifiers to all skill gain, hunger and thirst will deteriorate slower, and NPC reactions will be better
+    - below 40, negative modifiers to all skill gain, hunger and thirst deteriorate faster, and NPC reactions are worse
+    - mood 25 or below, you will no longer be able to take actions that do not increase mood
+    - 0, your character will commit suicide.  
 - Hunger (0-100) - how hungry your character is. This increases over time, and physical actions increase it further.
-  - low levels below 20 will increase your mood, help with skill gains, and reduce pain
-    - if your character tries to eat something that will take his hunger below 0, he will vomit and hunger will be increased significantly
-  - 60 and above,  hunger skill gain will slow down
-  - 80 and above,  affects all physical stats and stamina
-  - 100 means your character has starved to death 
+  - Initial value: 50
+  - Effects
+    - low levels below 20 will increase your mood, help with skill gains, and reduce pain
+      - if your character tries to eat something that will take his hunger below 0, he will vomit and hunger will be increased significantly
+    - 60 and above,  hunger skill gain will slow down
+    - 80 and above,  affects all physical stats and stamina
+    - 100 means your character has starved to death 
 - Thirst (0-100) - how thirsty your character is. This increases over time, hot and dry climates and physical actions increase it faster.
-  - low levels don't do much
-  - above 60, constitution will be reduced as well as skills that rely on constitution
-  - above 80, Charisma, beauty and social skills will be affected due to inability to speak
-  - 100 your character will die of dehydration.  
+  - Initial value: 20
+  - Effects
+    - low levels don't do much
+    - above 60, constitution will be reduced as well as skills that rely on constitution
+    - above 80, Charisma, beauty and social skills will be affected due to inability to speak
+    - 100 your character will die of dehydration.  
 - Overall Encumbrance (0 - STR modifier) - how much your character can carry, highly dependent on strength
   - High levels will cause your character to move slower, decrease dexterity and cause thirst, hunger, and mood, to worsen faster
 - Heat (0-100)- your internal temperature. Clothing, climate, physical actions all affect this stat.
-  - at 100 your character is cooked
-  - above 90 your character may get heat stroke
-  - above 80 will cause heat exhaustion lowering stamina and heat cramps increasing encumbrance and lowering physical stats
-  - Above 70 will cause increased thirst
-  - 20 you will get frostbite
-  - 10 will cause Hypothermia
-  - 0 will freeze you to death.  
-- Odor (-100 - 100) - how you smell to others.  NPCs give best reaction at 0.  Above that hunting animals and zombies can track you better and NPCs reactions will lower.  Below that makes you smell like death, zombies and hunting animals will leave you alone, but NPC reactions will be significantly lowered.  At -80 or below, NPCs may mistake you for a zombie and become hostile.  The better your personal Hygiene the closer to 0 you will stay.  Heat and physical actions will increase your odor, wearing clothes from dead zombies, walking over corpses, applying zombie parts, and infections will decrease this below 0. 
+  - Initial Value: 50
+  - Effects
+    - at 100 your character is cooked
+    - above 90 your character may get heat stroke
+    - above 80 will cause heat exhaustion lowering stamina and heat cramps increasing encumbrance and lowering physical stats
+    - Above 70 will cause increased thirst
+    - 70-20 - no adverse effects
+    - 20 you will get frostbite
+    - 10 will cause Hypothermia
+    - 0 will freeze you to death.  
+- Odor (-100 - 100) - how you smell to others.  The better your personal Hygiene the closer to 0 you will stay.  Heat and physical actions will increase your odor, wearing clothes from dead zombies, walking over corpses, applying zombie parts, and infections will decrease this below 0.
+  - Initial Value: 0
+  - Effects
+    - Above 0: hunting animals and zombies can track you better and NPCs reactions will lower
+    - NPCs give best reaction at 0.
+    - Below 0: makes you smell like death, zombies and hunting animals will leave you alone, but NPC reactions will be significantly lowered.
+    - -80 or below, NPCs may mistake you for a zombie and become hostile.
 
 - Speed - determined by Dexterity for physical actions or Intelligence for mental actions, level of skill being used, hunger, terrain, heat and encumbrance.  Determines turn speed.
 
-
 # Resistances
-- Pain, disease, injury, poison, food, drug are all stat based
-- Slashing, Piercing, and Blunt, electrical, chemical, and heat are all clothing based
+- Stat based
+  - Pain, disease, injury, poison, food, drug
+- clothing based 
+  - Slashing, Piercing, and Blunt, electrical, chemical, and heat
 
 # Player Attributes 
 ## Physical Stats
