@@ -1,0 +1,1 @@
+Diamond Square algorithm to produce continents.  Each continent will have a number assigned (0-n; n = number of continents).   Mountain ranges or trenches will form on each continent.  Then biome algorithm will run independently on each individual continent. 
